@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SweetAlert2 di Cloud</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <h2>Demo SweetAlert2 (Scalable Web)</h2>
+    <button onclick="showAlert()">Tampilkan Alert</button>
+
+    <script>
+        function showAlert() {
+            Swal.fire({
+              title: "Server aktif",
+              text: "Aplikasi berjalan di container Docker",
+              icon: "success"
+            });
+        }
+    </script>
+</body>
+</html>
